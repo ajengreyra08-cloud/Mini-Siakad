@@ -1,0 +1,80 @@
+{
+  "transkrip_nilai": {
+    "semester_1": {
+      "label_semester": "Semester 1",
+      "ip_semester": 3.65,
+      "sks_diambil": 20,
+      "daftar_matkul": {
+        "mk_101": {
+          "nama_mk": "Algoritma & Pemrograman",
+          "sks": 4,
+          "nilai_huruf": "A"
+        },
+        "mk_102": {
+          "nama_mk": "Matematika Diskrit",
+          "sks": 3,
+          "nilai_huruf": "B+"
+        },
+        "mk_103": {
+          "nama_mk": "Bahasa Inggris 1",
+          "sks": 2,
+          "nilai_huruf": "A"
+        },
+        "mk_104": {
+          "nama_mk": "Pengantar IT",
+          "sks": 3,
+          "nilai_huruf": "A-"
+        }
+      }
+    },
+    "semester_2": {
+      "label_semester": "Semester 2",
+      "ip_semester": 3.85,
+      "sks_diambil": 21,
+      "daftar_matkul": {
+        "mk_201": {
+          "nama_mk": "Struktur Data",
+          "sks": 4,
+          "nilai_huruf": "A"
+        },
+        "mk_202": {
+          "nama_mk": "Basis Data I",
+          "sks": 4,
+          "nilai_huruf": "A"
+        },
+        "mk_203": {
+          "nama_mk": "Sistem Operasi",
+          "sks": 3,
+          "nilai_huruf": "B"
+        },
+        "mk_204": {
+          "nama_mk": "Aljabar Linear",
+          "sks": 3,
+          "nilai_huruf": "A-"
+        }
+      }
+    },
+    "semester_3": {
+      "label_semester": "Semester 3",
+      "ip_semester": 3.50,
+      "sks_diambil": 18,
+      "daftar_matkul": {
+        "mk_301": {
+          "nama_mk": "Pemrograman Web",
+          "sks": 4,
+          "nilai_huruf": "B+"
+        },
+        "mk_302": {
+          "nama_mk": "Jaringan Komputer",
+          "sks": 3,
+          "nilai_huruf": "B"
+        },
+        "mk_303": {
+          "nama_mk": "Kecerdasan Buatan",
+          "sks": 3,
+          "nilai_huruf": "A"
+        }
+      }
+    }
+  }
+}

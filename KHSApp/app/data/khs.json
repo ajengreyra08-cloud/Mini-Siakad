@@ -1,0 +1,10 @@
+{
+    "matakuliah": [
+      { "kode": "IF101", "nama": "Pemrograman Dasar", "nilai_angka": 3.8, "nilai_huruf": "A" },
+      { "kode": "IF102", "nama": "Basis Data", "nilai_angka": 3.6, "nilai_huruf": "A-" },
+      { "kode": "IF103", "nama": "Jaringan Komputer", "nilai_angka": 3.3, "nilai_huruf": "B+" },
+      { "kode": "IF104", "nama": "Struktur Data", "nilai_angka": 3.9, "nilai_huruf": "A" },
+      { "kode": "IF105", "nama": "Kewirausahaan", "nilai_angka": 3.5, "nilai_huruf": "A-" }
+    ]
+  }
+  
